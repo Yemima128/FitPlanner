@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Lazydog";
+    src: url(../property/Lazydog.otf);
+}
+
+body {
+    font-family: "Alata";
+    background: linear-gradient(
+        to bottom,
+        #dae5ff 0%,
+        #cadeff 30%,
+        #1a3982 100%
+    );
+    min-height: 100vh;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #333a75;
+    height: 80px;
+    padding: 0 25px;
+    color: white;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.profile-picture img {
+    width: 60px;
+    border-radius: 50%;
+}
+
+.title {
+    font-family: "Lazydog", sans-serif;
+}
+
+.title-section {
+    text-align: center;
+    margin: 30px 0;
+    color: #333a75;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    align-items: stretch;
+}
+
+.card {
+    background: rgba(255,255,255,0.95);
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    backdrop-filter: blur(6px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h2 {
+    color: #333a75;
+    margin-bottom: 10px;
+}
+
+.item {
+    background: #eef1ff;
+    padding: 8px;
+    border-radius: 10px;
+    margin: 5px 0;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.item:hover {
+    transform: scale(1.03);
+}
+
+.item.done {
+    background: #4CAF50;
+    color: white;
+}
+
+.empty {
+    color: gray;
+    font-style: italic;
+}
+
+.card-actions {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.card-actions button {
+    flex: 1;
+    padding: 6px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+.btn-edit {
+    background: #333a75;
+    color: white;
+}
+
+.btn-edit:hover {
+    background: #4a51a0;
+}
+
+.btn-delete {
+    background: #ff6b6b;
+    color: white;
+}
+
+.btn-delete:hover {
+    background: #ff4d4d;
+}
+
+.edit-global {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+}
+
+.edit-global button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: #333a75;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.edit-global button:hover {
+    background: #4a51a0;
+}

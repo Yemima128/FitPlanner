@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in</title>
+    <link rel="stylesheet" href="style/sign-in.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alata&family=Viga&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <section class="picture-container">
+            <div class="picture-card">
+                <strong style="font-family: Alata;">Profile</strong><br>
+                <img src="property/Profile.jpg" id="profile-picture"><br>
+                <label for="input-picture">Upload image</label>
+                <input type="file" accept="image/jpg, image/jpeg, image/png" id="input-picture">
+            </div>
+        </section>
+        <aside class="profile-data">
+            <div class="title">
+                <h3 style="color: white;">welcome to</h3>
+                <h1>
+                    <span style="color: #86A6DF;">FIT</span><span>Planner</span>
+                </h1>
+            </div>
+            <div class="input-data">
+                <label for="name">Nama</label>
+                <input type="text" id="name">
+
+                <label for="height">Tinggi Badan</label>
+                <input type="number" id="height">
+
+                <label for="weight">Berat Badan</label>
+                <input type="number" id="weight">
+
+                <label for="motivation">Motivasi</label>
+                <input type="text" id="motivation">
+
+                <label for="olahraga">Olahraga per minggu</label>
+                <input type="number" id="olahraga">
+
+                <a href="choosing.html" class="back">
+                    ←
+                </a>
+                <button onclick="simpan()" class="next">Next</button>
+            </div>
+        </aside>
+    </div>
+    <script src="script/script2.js"></script>
+</body>
+
+</html>

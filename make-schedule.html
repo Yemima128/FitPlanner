@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Schedule</title>
+
+<link rel="stylesheet" href="style/make-schedule.css">
+<link href="https://fonts.googleapis.com/css2?family=Alata&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<button class="next-global" onclick="goNext()">Generate</button>
+
+<div class="card">
+
+    <div class="days">
+        <span id="prevDay"></span>
+        <h2 id="currentDay"></h2>
+        <span id="nextDay"></span>
+    </div>
+
+    <div id="content"></div>
+
+
+    <div class="buttons">
+        <button class="prev-next" onclick="prev()">Back</button>
+        <button class="prev-next" onclick="next()">Next</button>
+    </div>
+
+    <button id="generateBtn" onclick="generate()">Apply</button>
+
+</div>
+
+<script src="script/make-schedule.js"></script>
+
+</body>
+</html>

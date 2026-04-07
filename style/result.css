@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Lazydog";
+    src: url(../property/Lazydog.otf);
+}
+
+body {
+    background: linear-gradient(to bottom,
+            #1E3163 0%,
+            #2d4176 10%,
+            #afbfeb 120%);
+    display: block;
+    min-height: 100vh;
+    padding: 40px 0;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 900px;
+    font-family: 'Alata';
+    margin: auto;
+}
+
+header {
+    color: white;
+    font-size: 32px;
+    font-family: "Lazydog";
+    margin-top: -15px;
+    letter-spacing: -1px;
+}
+
+.profile-card {
+    background: white;
+    padding: 20px 30px;
+    border-radius: 20px;
+    display: inline-block;
+    margin: 30px 0;
+}
+
+.nama {
+    font-weight: bold;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.stats {
+    display: flex;
+    gap: 30px;
+    color: black;
+    font-weight: 500;
+}
+
+.space {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 150px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 25px;
+    min-width: 220px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.warnaI {
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.warnaP {
+    color: #9c5e45;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.warnaW {
+    color: #90c0ff;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.unit {
+    color: black;
+    font-size: 32px;
+}
+
+.label {
+    color: #888;
+    margin-top: 10px;
+    font-weight: 500;
+    margin-top: -10px;
+    margin-bottom: 7px;
+}
+
+.next {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    padding: 10px 40px;
+    border-radius: 20px;
+    border: none;
+    background: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.next:hover {
+    background: grey;
+}
+
+#riwayat {
+    width: 100%;
+    margin-top: 40px;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+#riwayat th,
+#riwayat td {
+    padding: 10px;
+    text-align: center;
+}
+
+#riwayat th {
+    background: #2d4176;
+    color: white;
+}
+
+#riwayat tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+#riwayat button {
+    padding: 5px 10px;
+    margin: 2px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#riwayat button:hover {
+    opacity: 0.8;
+}
+
+h3 {
+    color: #f2f2f2;
+}
